@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vivatbet-marketplace",
+  "description": "Plugin marketplace for Vivatbet plugins",
+  "owner": {
+    "name": "stromy-org"
+  },
+  "plugins": [
+    {
+      "name": "vivatbet",
+      "description": "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups",
+      "version": "0.1.0",
+      "author": {
+        "name": "William Masquelier"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stromy-org/vivatbet-plugin.git"
+      }
+    }
+  ]
+}

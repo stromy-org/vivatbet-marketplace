@@ -1,0 +1,12 @@
+# Changes here will be overwritten by Copier; DO NOT edit manually.
+_commit: v1.3.4
+_src_path: gh:stromy-org/claude-marketplace-template
+author_name: William Masquelier
+client_name: Vivatbet
+client_slug: vivatbet
+github_org: stromy-org
+marketplace_name: Vivatbet Plugin Marketplace
+marketplace_slug: vivatbet-marketplace
+plugin_description: 'Claude plugin for Vivatbet: branded documents through stromy-format
+    and verified contact lookups'
+plugin_slug: vivatbet-plugin
