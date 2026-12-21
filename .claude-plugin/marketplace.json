@@ -9,7 +9,7 @@
     {
       "name": "vivatbet",
       "description": "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "author": {
         "name": "William Masquelier"
       },
